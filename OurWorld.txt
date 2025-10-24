@@ -1,5 +1,12 @@
 Compiled by Peter Lowe [PL]
+<<<<<<< HEAD
 Complied by Lyna Polianchykova [LP]
+=======
+Voronov Danylo [VD]
+Mateusz Niklewicz [MN]
+Vladyslav Sharapov [VL]
+
+>>>>>>> 2b20bb856905e4f16a41a41cbc50d0a32acea016
 
 
 ++++++++++++++++++++++  Americas  ++++++++++++++++++++
