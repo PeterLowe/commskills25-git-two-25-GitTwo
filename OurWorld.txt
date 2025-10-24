@@ -16,10 +16,6 @@ The Pantanal in Brazil is the world's largest tropical wetland, spanning 81,000 
 -- Wyoming [VD]
 The centerpiece on top of the Wyoming State Capitol building is made from gold. When the copper of the dome started to tarnish, it was covered with a thin layer of gold
 
------ Brazil [vs]
-The Pantanal in Brazil is the world's largest tropical wetland, spanning 81,000 square miles.
-
-
 ++++++++++++++++++++++   Europe   ++++++++++++++++++++
 ----- France [pl]
 The French consume around 25,000 tons of snails each year.
