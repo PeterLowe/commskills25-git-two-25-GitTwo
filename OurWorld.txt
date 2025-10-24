@@ -6,16 +6,21 @@ Lyna Polianchykova [LP]
 
 
 ++++++++++++++++++++++  Americas  ++++++++++++++++++++
----- United States of America [pl]
+----- United States of America [pl]
 The world's 4th Longest River System is in the USA.
----- Brazil [MN]
+---- Brazil [MN][VS]
 One of the most legendary footballers Pele was from Brazil.
 
+The Pantanal in Brazil is the world's largest tropical wetland, spanning 81,000 square miles.
+
 ++++++++++++++++++++++   Europe   ++++++++++++++++++++
----- France [pl]
+----- France [pl]
 The French consume around 25,000 tons of snails each year.
 ---- Italy [MN]
 Italy has the oldest university in the world.
+
+----- Sweden [vs]
+Swedish automaker Koenigsegg’s latest marvel, the Gemera HV8, appears to be establishing itself as the world’s fastest four-seater road car.
 
 +++++++++++++++++++++     Africa  ++++++++++++++++++++
 ----- Egypt [pl]
@@ -23,14 +28,25 @@ Ancient Egyptian bakers sometimes kneaded bread dough with their feet.
 ----- Morocco [MN]
 Morocco can celebrate the new year 3 times in a year.
 
+----- Nigeria [vs]
+Nigeria is the most populous black nation in the world with over 170 million people
+
 ++++++++++++++++++++++    Asia    ++++++++++++++++++++
------- China [pl]
+----- China [pl]
 The Chinese invented ice cream over 4, 000 years ago by mixing milk with a rice mixture. 
 ------ Philippines [MN]
 The Philippines is consisted of 7,641 different islands.
+
+----- South Korea [vs]
+The Korean empire was noted in Chinese records as far back as the 7th century BCE but the country was annexed by Japan in 1910. After Japan’s surrender in WWII the country was divided in two, the northern part occupied by the Soviet Union, and the southern by the United States.
 
 +++++++++++++++++++ Rest of the Wrold ++++++++++++++++
 ----- GreenLand [pl]
 Greenland is home to the largest National Park in the world
 ----- New Zealand [MN]
 New Zealands actual 90 mile beach is only 56 miles.
+
+
+----- Australia [vs]
+The first cops in the country were all criminals. They were a band of eight of the most well-behaved convicts, formed in 1789 by Governor Arthur Philip.
+
