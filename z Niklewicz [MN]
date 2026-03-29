@@ -1,0 +1,62 @@
+[33mcommit 3fd7280888db53a73c612073636b711cffbc1eac[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mMateusz[m[33m, [m[1;31morigin/Mateusz[m[33m)[m
+Author: (Student  C00324309) Mateusz Niklewicz <C00324309@setu.ie>
+Date:   Fri Oct 24 10:32:11 2025 +0100
+
+    Added countries and Photos
+
+[33mcommit 11db0f8b13114ec5d2f23202989e27f7d9257390[m[33m ([m[1;31morigin/default[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mdefault[m[33m)[m
+Merge: e980fa7 901aea3
+Author: (Student  C00325751) Vasylyna Polianchykova <C00325751@setu.ie>
+Date:   Fri Oct 24 10:10:30 2025 +0100
+
+    Lyna
+
+[33mcommit e980fa7945acc7aabf80f825114520cc2d9055e2[m
+Merge: 13faec7 2b20bb8
+Author: (Student  C00325751) Vasylyna Polianchykova <C00325751@setu.ie>
+Date:   Fri Oct 24 10:03:49 2025 +0100
+
+    Lyna
+
+[33mcommit 901aea37ae88e31ce87b036144f19aca2eeeff61[m[33m ([m[1;31morigin/Vlad[m[33m)[m
+Author: Vladyslav-Sharapov <c00325055@setu.ie>
+Date:   Fri Oct 24 10:01:49 2025 +0100
+
+    Added My Name
+
+[33mcommit 2b20bb856905e4f16a41a41cbc50d0a32acea016[m
+Author: Vladyslav-Sharapov <c00325055@setu.ie>
+Date:   Fri Oct 24 10:00:12 2025 +0100
+
+    Vlad
+
+[33mcommit 21802616388e4b9b1922fff8af3c0cef4f04f015[m
+Merge: 5d3e9cd 4acc610
+Author: (Student  C00324309) Mateusz Niklewicz <C00324309@setu.ie>
+Date:   Fri Oct 24 09:55:49 2025 +0100
+
+    Merge branch 'default' of https://github.com/PeterLowe/git-two-25-matty-daniel-lyna into default
+
+[33mcommit 5d3e9cd79921730b1f42ab7edee711ca4e4e7940[m
+Author: (Student  C00324309) Mateusz Niklewicz <C00324309@setu.ie>
+Date:   Fri Oct 24 09:54:11 2025 +0100
+
+    Added name Mateusz
+
+[33mcommit 13faec7f0770cb0f95a759dab62e1cdfadfd57d6[m
+Author: (Student  C00325751) Vasylyna Polianchykova <C00325751@setu.ie>
+Date:   Fri Oct 24 09:54:02 2025 +0100
+
+    lyna
+
+[33mcommit 4acc610b4c8a24d845be3d1a8290e0a72c265524[m
+Author: (Student  C00325192) Danylo Voronov <C00325192@setu.ie>
+Date:   Fri Oct 24 09:45:54 2025 +0100
+
+    Danylo Has Added the name
+
+[33mcommit 40c3a133d7c29f7728709d256537efadd1f1c1b9[m
+Author: github-classroom[bot] <66690702+github-classroom[bot]@users.noreply.github.com>
+Date:   Fri Oct 24 08:30:26 2025 +0000
+
+    Initial commit
